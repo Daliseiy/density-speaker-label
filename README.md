@@ -17,10 +17,10 @@ This project provides an program to **transcribe customer service call recording
 
 ## Transcription Model: Whisper
 
-The transcription is powered by **Whisper**, OpenAI’s state-of-the-art speech-to-text model.
+The transcription is powered by **Whisper**, OpenAI’s state-of-the-art speech-to-text model for.
 
 - **Why Whisper?**  
-  I've consistently found Whisper to deliver the best transcription accuracy over the past two years.
+  I've consistently found Whisper to deliver decent accuracy over time, However you can try other models if you so desire it.
 
 - **Requirements:**  
   An OpenAI account and API key are needed. You can obtain one through the [OpenAI Developer Portal](https://platform.openai.com/docs/guides/speech-to-text).
